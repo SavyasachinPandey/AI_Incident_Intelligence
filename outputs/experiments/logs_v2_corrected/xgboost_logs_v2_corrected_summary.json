@@ -1,0 +1,29 @@
+{
+    "model": "XGBoost",
+    "features": [
+        "service",
+        "cpu_max",
+        "memory_max",
+        "latency_max",
+        "trace_duration_max",
+        "trace_error_count",
+        "trace_degraded_count",
+        "trace_span_count",
+        "message_text"
+    ],
+    "text_vectorizer": "TF-IDF",
+    "validation": {
+        "accuracy": 0.9948979591836735,
+        "precision": 0.967741935483871,
+        "recall": 1.0,
+        "f1": 0.9836065573770492,
+        "pr_auc": 0.9974229333260262
+    },
+    "test": {
+        "accuracy": 0.9965986394557823,
+        "precision": 0.98989898989899,
+        "recall": 0.98989898989899,
+        "f1": 0.98989898989899,
+        "pr_auc": 0.9997999799979997
+    }
+}

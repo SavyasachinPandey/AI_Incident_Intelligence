@@ -1,0 +1,14 @@
+{
+  "purpose": "Saved-model predictions for train, validation, and test; test outputs verified against existing corrected predictions",
+  "models_retrained": false,
+  "modalities": [
+    "logs",
+    "metrics",
+    "traces"
+  ],
+  "split_counts": {
+    "train": 196,
+    "test": 42,
+    "validation": 42
+  }
+}

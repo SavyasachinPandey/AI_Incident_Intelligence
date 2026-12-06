@@ -1,0 +1,36 @@
+{
+    "evaluation": "held_out_test_split",
+    "test_requests": 42,
+    "test_service_rows": 210,
+    "incident_requests": 27,
+    "normal_requests": 15,
+    "root_cause": {
+        "detection_recall": 0.9259,
+        "identification_accuracy_all_incidents": 0.9259,
+        "identification_accuracy_when_detected": 1.0,
+        "correctly_detected_incidents": 25,
+        "correctly_identified_roots": 25,
+        "normal_requests_with_false_root": 0
+    },
+    "failure_propagation": {
+        "micro_precision": 1.0,
+        "micro_recall": 0.9692,
+        "micro_f1": 0.9844,
+        "true_positive": 63,
+        "false_positive": 0,
+        "false_negative": 2,
+        "exact_impact_match_requests": 40,
+        "exact_impact_match_rate": 0.9524,
+        "mean_request_impact_f1": 0.5952
+    },
+    "topology": {
+        "services": [
+            "api_gateway",
+            "database_service",
+            "order_service",
+            "payment_service",
+            "user_service"
+        ],
+        "edges": 6
+    }
+}

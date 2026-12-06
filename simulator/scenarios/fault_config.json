@@ -1,0 +1,44 @@
+{
+  "scenarios": [
+    {
+      "fault_type": "cpu_spike",
+      "target_service": "payment_service",
+      "severity": "high",
+      "duration_seconds": 30,
+      "cpu_multiplier": 3.0
+    },
+    {
+      "fault_type": "memory_leak",
+      "target_service": "order_service",
+      "severity": "critical",
+      "duration_seconds": 60,
+      "memory_growth_mb": 100
+    },
+    {
+      "fault_type": "database_slowdown",
+      "target_service": "database_service",
+      "severity": "high",
+      "duration_seconds": 30,
+      "latency_multiplier": 5.0
+    },
+    {
+      "fault_type": "service_crash",
+      "target_service": "payment_service",
+      "severity": "critical",
+      "duration_seconds": 20
+    },
+    {
+      "fault_type": "network_delay",
+      "target_service": "user_service",
+      "severity": "medium",
+      "duration_seconds": 30,
+      "delay_ms": 500
+    },
+    {
+      "fault_type": "dependency_failure",
+      "target_service": "database_service",
+      "severity": "critical",
+      "duration_seconds": 30
+    }
+  ]
+}

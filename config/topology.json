@@ -1,0 +1,31 @@
+{
+  "system_name": "AI Incident Intelligence",
+  "version": "1.0",
+  "services": [
+    {
+      "name": "api_gateway",
+      "type": "gateway",
+      "dependencies": ["user_service", "order_service"]
+    },
+    {
+      "name": "user_service",
+      "type": "application",
+      "dependencies": ["database_service"]
+    },
+    {
+      "name": "order_service",
+      "type": "application",
+      "dependencies": ["payment_service", "database_service"]
+    },
+    {
+      "name": "payment_service",
+      "type": "application",
+      "dependencies": ["database_service"]
+    },
+    {
+      "name": "database_service",
+      "type": "database",
+      "dependencies": []
+    }
+  ]
+}

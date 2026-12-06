@@ -1,0 +1,46 @@
+{
+  "test_requests": 42,
+  "request_service_rows": 210,
+  "modalities": [
+    "logs",
+    "metrics",
+    "traces"
+  ],
+  "fusion_rule": "majority vote across available modality predictions; ties are not positive",
+  "accuracy": 0.9952380952380953,
+  "precision": 1.0,
+  "recall": 0.9873417721518988,
+  "f1": 0.9936305732484076,
+  "confusion_matrix": [
+    [
+      131,
+      0
+    ],
+    [
+      1,
+      78
+    ]
+  ],
+  "actual_anomaly_service_rows": 79,
+  "fused_anomaly_service_rows": 78,
+  "root_cause_service_rows": 27,
+  "impacted_service_rows": 65,
+  "scenario_report": {
+    "fault": {
+      "requests": 27,
+      "service_rows": 135,
+      "actual_anomaly_services": 79,
+      "fused_anomaly_services": 78,
+      "root_cause_services": 27,
+      "impacted_services": 65
+    },
+    "normal": {
+      "requests": 15,
+      "service_rows": 75,
+      "actual_anomaly_services": 0,
+      "fused_anomaly_services": 0,
+      "root_cause_services": 0,
+      "impacted_services": 0
+    }
+  }
+}

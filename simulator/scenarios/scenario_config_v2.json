@@ -1,0 +1,83 @@
+{
+  "project": "AI Incident Intelligence",
+  "version": 2,
+  "random_seed": 42,
+  "scenario_settings": {
+    "normal_requests": 100,
+    "fault_requests_per_scenario": 30,
+    "request_types": [
+      "login",
+      "create_order"
+    ],
+    "severity_levels": [
+      "medium",
+      "high",
+      "critical"
+    ]
+  },
+  "scenarios": [
+    {
+      "scenario_id": "SCN_NORMAL_001",
+      "scenario_type": "normal",
+      "fault_type": null,
+      "target_service": null,
+      "fault_value": null,
+      "severity": "none",
+      "description": "Normal system traffic without injected faults"
+    },
+    {
+      "scenario_id": "SCN_CPU_001",
+      "scenario_type": "fault",
+      "fault_type": "cpu_spike",
+      "target_service": "payment_service",
+      "fault_value": 5.0,
+      "severity": "high",
+      "description": "CPU utilization spike in payment service"
+    },
+    {
+      "scenario_id": "SCN_MEMORY_001",
+      "scenario_type": "fault",
+      "fault_type": "memory_leak",
+      "target_service": "order_service",
+      "fault_value": 300.0,
+      "severity": "critical",
+      "description": "Memory pressure in order service"
+    },
+    {
+      "scenario_id": "SCN_DATABASE_001",
+      "scenario_type": "fault",
+      "fault_type": "database_slowdown",
+      "target_service": "database_service",
+      "fault_value": 5.0,
+      "severity": "high",
+      "description": "Database response slowdown"
+    },
+    {
+      "scenario_id": "SCN_CRASH_001",
+      "scenario_type": "fault",
+      "fault_type": "service_crash",
+      "target_service": "payment_service",
+      "fault_value": null,
+      "severity": "critical",
+      "description": "Payment service crash"
+    },
+    {
+      "scenario_id": "SCN_NETWORK_001",
+      "scenario_type": "fault",
+      "fault_type": "network_delay",
+      "target_service": "user_service",
+      "fault_value": 500.0,
+      "severity": "medium",
+      "description": "Network delay affecting user service"
+    },
+    {
+      "scenario_id": "SCN_DEPENDENCY_001",
+      "scenario_type": "fault",
+      "fault_type": "dependency_failure",
+      "target_service": "database_service",
+      "fault_value": null,
+      "severity": "critical",
+      "description": "Database dependency failure"
+    }
+  ]
+}

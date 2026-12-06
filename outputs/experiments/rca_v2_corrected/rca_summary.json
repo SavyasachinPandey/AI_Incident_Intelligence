@@ -1,0 +1,132 @@
+{
+  "model": "XGBoost binary root-cause service classifier",
+  "data": "C:\\AI_Incident_Intelligence\\outputs\\experiments\\evidence_fusion_v2_corrected\\evidence_fusion_all_splits.csv",
+  "feature_columns": [
+    "logs_probability",
+    "logs_predicted",
+    "logs_record_count",
+    "metrics_probability",
+    "metrics_predicted",
+    "metrics_record_count",
+    "traces_probability",
+    "traces_predicted",
+    "traces_record_count",
+    "logs_available",
+    "metrics_available",
+    "traces_available",
+    "available_modalities",
+    "positive_votes",
+    "fusion_score",
+    "required_votes",
+    "fused_anomaly",
+    "service_api_gateway",
+    "service_database_service",
+    "service_order_service",
+    "service_payment_service",
+    "service_user_service"
+  ],
+  "feature_count": 22,
+  "target": "actual_root_cause",
+  "threshold": 0.5,
+  "train": {
+    "rows": 980,
+    "positive_root_causes": 126,
+    "negative_services": 854,
+    "scale_pos_weight": 6.777777777777778
+  },
+  "validation": {
+    "rows": 210,
+    "actual_root_causes": 27,
+    "predicted_root_causes": 29,
+    "accuracy": 0.9809523809523809,
+    "precision": 0.896551724137931,
+    "recall": 0.9629629629629629,
+    "f1": 0.9285714285714286,
+    "confusion_matrix": [
+      [
+        180,
+        3
+      ],
+      [
+        1,
+        26
+      ]
+    ],
+    "classification_report": {
+      "0": {
+        "precision": 0.994475138121547,
+        "recall": 0.9836065573770492,
+        "f1-score": 0.989010989010989,
+        "support": 183.0
+      },
+      "1": {
+        "precision": 0.896551724137931,
+        "recall": 0.9629629629629629,
+        "f1-score": 0.9285714285714286,
+        "support": 27.0
+      },
+      "accuracy": 0.9809523809523809,
+      "macro avg": {
+        "precision": 0.9455134311297391,
+        "recall": 0.9732847601700061,
+        "f1-score": 0.9587912087912088,
+        "support": 210.0
+      },
+      "weighted avg": {
+        "precision": 0.981884984895082,
+        "recall": 0.9809523809523809,
+        "f1-score": 0.9812401883830457,
+        "support": 210.0
+      }
+    },
+    "roc_auc": 0.9957498482088647
+  },
+  "test": {
+    "rows": 210,
+    "actual_root_causes": 27,
+    "predicted_root_causes": 25,
+    "accuracy": 0.9904761904761905,
+    "precision": 1.0,
+    "recall": 0.9259259259259259,
+    "f1": 0.9615384615384616,
+    "confusion_matrix": [
+      [
+        183,
+        0
+      ],
+      [
+        2,
+        25
+      ]
+    ],
+    "classification_report": {
+      "0": {
+        "precision": 0.9891891891891892,
+        "recall": 1.0,
+        "f1-score": 0.9945652173913043,
+        "support": 183.0
+      },
+      "1": {
+        "precision": 1.0,
+        "recall": 0.9259259259259259,
+        "f1-score": 0.9615384615384616,
+        "support": 27.0
+      },
+      "accuracy": 0.9904761904761905,
+      "macro avg": {
+        "precision": 0.9945945945945946,
+        "recall": 0.962962962962963,
+        "f1-score": 0.9780518394648829,
+        "support": 210.0
+      },
+      "weighted avg": {
+        "precision": 0.9905791505791506,
+        "recall": 0.9904761904761905,
+        "f1-score": 0.9903189202102245,
+        "support": 210.0
+      }
+    },
+    "roc_auc": 0.9971665654725763
+  },
+  "caution": "Base modality models generated in-sample predictions for RCA training rows; validation and test metrics are held-out. OOF stacking can be added later if needed."
+}
